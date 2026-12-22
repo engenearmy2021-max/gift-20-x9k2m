@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>For Biksii, at twenty</title>
+<style>
+@font-face{font-family:P;src:url(fonts/playfair-display-latin-400-normal.woff2)}
+@font-face{font-family:P;font-weight:700;src:url(fonts/playfair-display-latin-700-normal.woff2)}
+@font-face{font-family:P;font-style:italic;src:url(fonts/playfair-display-latin-400-italic.woff2)}
+@font-face{font-family:H;src:url(fonts/caveat-latin-500-normal.woff2)}
+@font-face{font-family:C;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+:root{--wine:#6b1426;--red:#a3263a;--pink:#e9b7b9;--blush:#f6dcd8;--cream:#f7efe2;--ink:#3b2224;--gold:#b08d57}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{background:#3d0b16 radial-gradient(circle at 50% 35%,#7a1b30,#2a060e 75%);font-family:C,Georgia,serif;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;touch-action:none}
+#book{position:relative;width:min(94vw,440px,calc((100vh - 90px)*.6));width:min(94vw,440px,calc((100dvh - 90px)*.6));aspect-ratio:3/5;perspective:1800px}
+.page{position:absolute;inset:0;transform-origin:left center;transition:transform .8s cubic-bezier(.4,.1,.2,1),visibility 0s;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px 14px 14px 4px;overflow:hidden;container-type:size;background:var(--cream);box-shadow:0 14px 34px #0008}
+.page.turned{transform:rotateY(-180deg);pointer-events:none}
+.page.far{visibility:hidden}
+.in{position:absolute;inset:0;padding:7cqw 7cqw 9cqw 9cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4cqw;text-align:center;
+ background:linear-gradient(90deg,#6b142626,transparent 7%),repeating-linear-gradient(0deg,#8a5a3008 0 1px,transparent 1px 4px),radial-gradient(circle at 50% 50%,transparent 55%,#b08d5733)}
+.pink .in{background-color:var(--blush)}
+.dark .in{background:linear-gradient(90deg,#0005,transparent 7%),var(--wine);color:var(--cream)}
+.dark .in::before{content:"";position:absolute;inset:4cqw;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:1.2cqw;pointer-events:none}
+h1{font:700 17cqw/1 P,serif}h2{font:italic 400 8.5cqw/1.15 P,serif;color:var(--red)}.dark h2{color:var(--pink)}
+.small{font-size:4.2cqw;letter-spacing:.3em;text-transform:uppercase}
+p{font-size:5.2cqw;line-height:1.35}
+.hand{font-family:H,cursive;font-size:7cqw;line-height:1.1}
+figure{background:#fffdf8;padding:2.6cqw 2.6cqw 1.5cqw;box-shadow:0 2cqw 5cqw #4a1a2040;position:relative;max-width:100%;transform:rotate(var(--r,-1.5deg))}
+figure::before{content:"";position:absolute;top:-2.6cqw;left:50%;width:20cqw;height:6cqw;margin-left:-10cqw;background:#e9b7b9bb;transform:rotate(-3deg);z-index:1}
+figure img{display:block;max-width:100%;max-height:var(--h,62cqh);margin:0 auto}
+figcaption{font:500 6.2cqw/1.1 H,cursive;padding:1.5cqw 0 0;width:0;min-width:100%}
+.date{font:italic 4.2cqw P,serif;color:var(--red)}
+.two figure{--h:33cqh}.two figure:nth-of-type(1){align-self:flex-start}.two figure:nth-of-type(2){align-self:flex-end;--r:2deg}.two{gap:5cqw}
+.letter .in{justify-content:flex-start;padding-top:10cqw;text-align:left;align-items:stretch}.letter p{font-size:5.3cqw}
+ol{list-style:none;counter-reset:n;text-align:left;width:100%}
+li{counter-increment:n;font-size:5cqw;line-height:1.2;padding:1.7cqw 0 1.7cqw 10cqw;border-bottom:1px dashed #a3263a55;position:relative}
+li::before{content:counter(n);position:absolute;left:0;font:italic 6cqw P,serif;color:var(--red)}
+button{font:500 5cqw C,Georgia,serif;background:var(--red);color:var(--cream);border:1px solid var(--gold);border-radius:99px;padding:2.5cqw 6cqw;cursor:pointer}
+video{display:block;width:100%;max-height:52cqh;background:#000}
+.big{font:700 24cqw/1 P,serif;color:var(--pink)}
+#candles{display:grid;grid-template-columns:repeat(10,1fr);width:72cqw;align-items:end}
+.c{width:1.8cqw;height:9cqw;margin:4cqw auto 0;background:repeating-linear-gradient(45deg,var(--pink) 0 3px,#fff 3px 6px);position:relative}
+.c::after{content:"";position:absolute;bottom:100%;left:-.6cqw;width:3cqw;height:4.5cqw;border-radius:50% 50% 45% 45%;background:radial-gradient(#fff6b0,#ff9a2e);animation:f .5s infinite alternate}
+.out .c::after{display:none}@keyframes f{to{transform:scale(.85,1.1)}}
+#cake{width:80cqw;height:20cqw;background:linear-gradient(var(--blush) 30%,var(--pink) 30% 65%,var(--red) 65%);border-radius:3cqw;margin-top:-4cqw}
+nav{display:flex;gap:22px;align-items:center;color:var(--blush);font-size:16px}
+nav button{font-size:24px;width:48px;height:40px;padding:0}nav button:disabled{opacity:.25}
+.fall{position:fixed;top:-30px;pointer-events:none;z-index:999;animation:d linear forwards}@keyframes d{to{transform:translateY(110vh) rotate(360deg)}}
+</style></head><body>
+<main id="book" aria-label="Our memory book"></main>
+<nav><button id="prev" aria-label="Previous page">‹</button><span id="num"></span><button id="next" aria-label="Next page">›</button></nav>
+<script src="content.js"></script>
+<script>
+const fig=(k,r)=>`<figure style="--r:${r||'-1.5deg'}"><img src="img/${k}.jpg" alt="Us"><figcaption>${PHOTOS[k][1]}</figcaption></figure>`;
+const date=k=>PHOTOS[k][0]?`<div class="date">${PHOTOS[k][0]}</div>`:'';
+const one=(k,title,cls,r)=>[cls||'',`${title?`<h2>${title}</h2>`:''}${date(k)}${fig(k,r)}`];
+const two=(a,b,cls)=>['two '+(cls||''),`${fig(a,'-2.5deg')}${fig(b,'2.5deg')}`];
+const video=(n,t,c)=>['pink',`<h2>${t}</h2><figure style="width:100%"><video controls playsinline preload="none" poster="media/${n}.jpg" src="media/${n}.mp4"></video><figcaption>${c}</figcaption></figure><div class="small">tap to play</div>`];
+const days=Math.floor((Date.now()-new Date(2024,7,9))/864e5);
+const pages=[
+ ['dark',`<div class="small">Volume XX</div><h1>Biksii</h1><h2>a book of us</h2><p>23 · 12 · 2026</p><button data-go>Open me ♥</button>`],
+ ['pink',`<div class="small">For Sathvik</div><h2>Happy 20th birthday,<br>my biksii</h2><p>Twenty years of you,<br>and the last two have been my favourite.</p><div class="hand">love, your bubu</div><div class="small">swipe to turn the page</div>`],
+ one('hall','before we were us'),
+ ['dark',`<div class="small">and then came</div><h1>9 · 8</h1><h2>August 2024</h2><p>the day we became us</p><div style="font:700 18cqw P,serif;color:var(--pink)">${days}</div><p>days, and counting</p>`],
+ one('beach','our first chapter','','1.5deg'),
+ one('library','','pink'),
+ one('kiss','','','2deg'),
+ two('peace','glasses'),
+ one('hug','home','pink'),
+ one('bench','','','1.5deg'),
+ one('kurta','','pink'),
+ one('scarf','my favourite view'),
+ one('saree','main characters','pink','1.5deg'),
+ two('cam','hair'),
+ one('sleep','','pink'),
+ one('cinema','date night'),
+ video('cinema','roll the tape','the balloon had a bigger role than us'),
+ video('gift','lucky me','lucky enough to be loved like this'),
+ one('selfie','','pink','1.5deg'),
+ one('night',''),
+ ...LETTER.map((l,i)=>['letter',`${i?'':'<h2>My biksii,</h2>'}${l.map(t=>`<p>${t}</p>`).join('')}${i==LETTER.length-1?'<div class="hand" style="text-align:right">forever yours,<br>bubu</div>':''}<audio controls preload="metadata" ${i?'hidden':''} data-voice style="display:none;width:100%"></audio>`]),
+ ['pink',`<h2>10 things I love about you</h2><ol>${REASONS.map(r=>`<li>${r}</li>`).join('')}</ol><div class="hand">there's a huge list, I had to stop</div>`],
+ ['dark',`<div class="small">Bank of Bubu &amp; Biksii</div><h2>Fixed deposit</h2><div style="font:700 17cqw P,serif">₹2,00,000</div><p>Lock-in period: forever.</p><button id="wd">Withdraw</button><div class="hand" id="msg">save the 2 lakhs forever</div>`],
+ ['pink',`<h2>Make a wish, birthday boy</h2><div id="cakew"><div id="candles">${'<i class="c"></i>'.repeat(20)}</div><div id="cake"></div></div><button id="blow">Blow out the candles</button><div class="hand" id="wish">20 candles, one wish</div>`],
+ ['dark',`<div class="big">20</div><h2>Happy birthday,<br>Sathvik</h2><p>Here's to all the pages we haven't filled yet.</p><div class="hand">I love you, biksii ♥<br>— bubu</div><button id="again">Read it again</button>`]
+];
+const book=document.getElementById('book');
+book.innerHTML=pages.map((p,i)=>`<section class="page ${p[0]}" style="z-index:${pages.length-i}"><div class="in">${p[1]}</div></section>`).join('');
+const els=[...book.children];let cur=0;
+function show(n){
+  cur=Math.max(0,Math.min(pages.length-1,n));
+  els.forEach((e,i)=>{e.classList.toggle('turned',i<cur);e.classList.toggle('far',Math.abs(i-cur)>1);e.inert=i!==cur});
+  book.querySelectorAll('video,audio').forEach(v=>v.pause());
+  prev.disabled=!cur;next.disabled=cur==pages.length-1;num.textContent=`${cur+1} / ${pages.length}`;
+}
+function rain(){for(let i=0;i<70;i++){const s=document.createElement('span');s.className='fall';s.textContent=['♥','❀','✦','♥'][i%4];s.style.cssText=`left:${Math.random()*100}vw;color:${['#e9b7b9','#e0455e','#d8b06a','#fff'][i%4]};font-size:${14+Math.random()*22}px;animation-duration:${2.5+Math.random()*3}s;animation-delay:${Math.random()}s`;document.body.append(s);setTimeout(()=>s.remove(),7000)}}
+prev.onclick=()=>show(cur-1);next.onclick=()=>show(cur+1);
+const tries=["Request denied by Bubu.","Nice try, biksii.","The 2 lakhs are saved. Forever.","Manager (bubu) is not available.","No. Lol."];let t=0;
+book.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if('go'in b.dataset){show(1);rain()}
+  if(b.id=='wd')document.getElementById('msg').textContent=tries[t++%tries.length];
+  if(b.id=='blow'){document.getElementById('cakew').classList.add('out');document.getElementById('wish').textContent="wish sealed. turn the page ♥";rain()}
+  if(b.id=='again'){document.getElementById('cakew').classList.remove('out');show(0)}
+};
+let x=null;
+addEventListener('pointerdown',e=>x=e.target.closest('video,audio,button')?null:e.clientX);
+addEventListener('pointerup',e=>{if(x===null)return;const d=e.clientX-x;x=null;
+  if(Math.abs(d)>40)show(cur+(d<0?1:-1));
+  else if(e.target.closest('#book')){const r=book.getBoundingClientRect();show(cur+(e.clientX-r.left>r.width*.35?1:-1))}});
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(cur+1);if(e.key=='ArrowLeft')show(cur-1)});
+// optional voice note: put voice.m4a or voice.mp3 next to index.html
+const a=book.querySelector('[data-voice]');const src=['voice.m4a','voice.mp3'];let s=0;
+a.onloadedmetadata=()=>a.style.display='block';a.onerror=()=>{if(++s<src.length)a.src=src[s]};a.src=src[0];
+show(0);
+</script></body></html>
